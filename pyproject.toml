@@ -1,0 +1,24 @@
+[project]
+name = "grocery-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "harshbora94", email = "harshsbora@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi[standard]>=0.165.0",
+    "jinja2>=3.1.6",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "sqlmodel>=0.0.50",
+]
+
+[project.scripts]
+grocery-project = "grocery_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
