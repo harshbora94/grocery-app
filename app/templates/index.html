@@ -9,8 +9,18 @@
 </head>
 <body>
   <main class="container">
-    <h1>{{ house_name }} Groceries</h1>
-    <p>Setup works!</p>
+    <h1>House Groceries</h1>
+
+{% for store in stores %}
+  <article>
+    <h2>{{ store.name }}</h2>
+    <ul>
+      {% for item in items if item.store_id == store.id %}
+        <li>{{ item.name }}</li>
+      {% endfor %}
+    </ul>
+  </article>
+{% endfor %}
   </main>
 </body>
 </html>
